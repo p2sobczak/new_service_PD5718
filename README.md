@@ -108,11 +108,14 @@ Bezpośrednio po scaleniu obie gałęzie wskazywały ten sam commit.
 
 ### Porównanie z zadaniem GIT_7
 
-W trybie fast-forward Git przesuwa wskaźnik gałęzi. Gdy historie gałęzi
-się rozchodzą, zwykłe scalenie trójstronne wykorzystuje ich wspólnego
-przodka i oba końcowe commity. Po udanym scaleniu powstaje commit
-scalający z dwoma rodzicami. Taki commit można również wymusić opcją
-`--no-ff`, nawet gdy historie pozwalają na fast-forward.
+W zadaniu `GIT_7` gałęzie `main` i `test` miały własne commity po
+rozgałęzieniu. W obu gałęziach dopisano różne treści na końcu `README.md`.
+Polecenie `git merge test` uruchomiło scalenie trójstronne. Git zgłosił
+konflikt w tym pliku. Po ręcznym rozwiązaniu konfliktu i dodaniu zmian
+do indeksu zadanie przewidywało utworzenie commita scalającego
+z dwoma rodzicami.
 
-Tryb faktycznie zastosowany w zadaniu GIT_7 wymaga potwierdzenia
-na podstawie jego instrukcji lub historii commitów.
+W tym projekcie po `git rebase main` commit `eee4906` na gałęzi `main`
+był przodkiem ostatniego commita `marketing` (`2e80bcf`). Git wykonał
+więc fast-forward i przesunął wskaźnik `main` na `2e80bcf` bez
+tworzenia osobnego commita scalającego.
