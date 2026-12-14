@@ -7,3 +7,8 @@ przez telefon lub wideorozmowę.
 Cele:
 Ułatwienie dostępu do konsultacji oraz ograniczenie liczby dojazdów
 do placówki w sprawach, które można omówić zdalnie.
+
+Korzyści dla pacjentów:
+- Oszczędność czasu dzięki ograniczeniu dojazdów do placówki.
+- Łatwiejszy kontakt z lekarzem w sprawach odpowiednich do konsultacji zdalnej.
+- Możliwość odbycia konsultacji z domu.
