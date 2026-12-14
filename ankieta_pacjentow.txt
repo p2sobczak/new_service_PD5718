@@ -1,0 +1,6 @@
+Ankieta dla pacjentów:
+
+1. Czy korzystałeś wcześniej z telekonsultacji? (tak/nie)
+2. Którą formę kontaktu preferujesz? (telefon/wideo)
+3. Co może utrudnić Ci skorzystanie z telekonsultacji?
+4. Jakich informacji potrzebujesz przed pierwszą telekonsultacją?
