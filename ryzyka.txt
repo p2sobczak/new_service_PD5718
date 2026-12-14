@@ -1,0 +1,6 @@
+Potencjalne ryzyka:
+
+1. Niestabilne połączenie internetowe może przerwać wideorozmowę.
+2. Podczas części konsultacji może być konieczne badanie w placówce.
+3. Pacjent może nie mieć warunków do poufnej rozmowy.
+4. Awaria systemu rejestracji może utrudnić umawianie wizyt.
