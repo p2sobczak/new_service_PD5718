@@ -1,0 +1,7 @@
+Etapy wdrożenia:
+
+1. Tydzień 1: przygotowanie systemu rejestracji i test połączeń.
+2. Tydzień 2: szkolenie personelu i próbne telekonsultacje.
+3. Tydzień 3: kampania informacyjna dla pacjentów.
+4. Tydzień 4: pilotaż usługi i zebranie opinii uczestników.
+5. Tydzień 5: podsumowanie pilotażu i uruchomienie usługi.

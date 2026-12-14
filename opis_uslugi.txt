@@ -1,0 +1,9 @@
+Nazwa usługi: Telekonsultacje zdrowotne
+
+Opis:
+Usługa umożliwia pacjentom umówienie konsultacji z lekarzem
+przez telefon lub wideorozmowę.
+
+Cele:
+Ułatwienie dostępu do konsultacji oraz ograniczenie liczby dojazdów
+do placówki w sprawach, które można omówić zdalnie.
